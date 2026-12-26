@@ -1,3 +1,8 @@
 .freebuff/
 .claude/
 .agents/
+node_modules/
+client/dist/
+.env
+.env.*
+*.log

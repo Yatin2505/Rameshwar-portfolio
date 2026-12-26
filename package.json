@@ -1,0 +1,18 @@
+{
+  "name": "rameshwar-katre-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Bilingual portfolio website of Rameshwar Dharamlal Katre (MERN stack)",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -k -n server,client -c green,cyan \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "preview": "npm run build && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}

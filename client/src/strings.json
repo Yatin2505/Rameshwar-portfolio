@@ -1,0 +1,826 @@
+{
+  "topbar.region": {
+    "hi": "बैहर और परसवाड़ा, जिला बालाघाट, मध्य प्रदेश",
+    "en": "Baihar and Paraswada, District Balaghat, Madhya Pradesh"
+  },
+  "brand.name": {
+    "hi": "रामेश्वर धरमलाल कटरे",
+    "en": "Rameshwar Dharamlal Katre"
+  },
+  "brand.sub": {
+    "hi": "समाजसेवी और भाजपा कार्यकर्ता",
+    "en": "Social Worker and BJP Karyakarta"
+  },
+  "nav.home": {
+    "hi": "मुख्य पृष्ठ",
+    "en": "Home"
+  },
+  "nav.about": {
+    "hi": "परिचय",
+    "en": "About"
+  },
+  "nav.work": {
+    "hi": "कार्य",
+    "en": "Work"
+  },
+  "nav.updates": {
+    "hi": "गतिविधि",
+    "en": "Updates"
+  },
+  "nav.media": {
+    "hi": "मीडिया",
+    "en": "Media"
+  },
+  "nav.contact": {
+    "hi": "संपर्क",
+    "en": "Contact"
+  },
+  "hero.nameEn": {
+    "hi": "Rameshwar Dharamlal Katre",
+    "en": "Rameshwar Dharamlal Katre"
+  },
+  "hero.lede": {
+    "hi": "बैहर और परसवाड़ा के समाजसेवी, जो जनता की सेवा में सदैव तत्पर हैं।",
+    "en": "A social worker from Baihar and Paraswada, always ready to serve the people."
+  },
+  "hero.btnAbout": {
+    "hi": "परिचय जानें",
+    "en": "Know More"
+  },
+  "hero.btnContact": {
+    "hi": "संपर्क करें",
+    "en": "Get in Touch"
+  },
+  "hero.cap": {
+    "hi": "भाजपा कार्यकर्ता, बैहर और परसवाड़ा",
+    "en": "BJP karyakarta, Baihar and Paraswada"
+  },
+  "q1": {
+    "hi": "वसुधैव कुटुम्बकम्",
+    "en": "Vasudhaiva Kutumbakam"
+  },
+  "q2": {
+    "hi": "मेरा गाँव, मेरा तीर्थ",
+    "en": "My Village, My Tirtha"
+  },
+  "q3": {
+    "hi": "राष्ट्र सर्वोपरि, समर्पण ही संकल्प",
+    "en": "Nation First, Dedication is the Resolve"
+  },
+  "intro.title": {
+    "hi": "जनता की सेवा, जीवन का संकल्प",
+    "en": "Service to the people, a life's resolve"
+  },
+  "intro.p1": {
+    "hi": "रामेश्वर धरमलाल कटरे मध्य प्रदेश के बालाघाट जिले में बैहर और परसवाड़ा क्षेत्र के समाजसेवी हैं। वे भारतीय जनता पार्टी से जुड़े हैं और ज़मीनी स्तर पर लोगों के बीच काम करते हैं।",
+    "en": "Rameshwar Dharamlal Katre is a social worker from the Baihar and Paraswada areas of Balaghat district, Madhya Pradesh. He is associated with the Bharatiya Janata Party and works among the people at the grassroots level."
+  },
+  "intro.p2": {
+    "hi": "अपने गाँव और क्षेत्र के लोगों से जुड़े रहना, उनकी समस्याएँ समझना और जहाँ तक संभव हो सहयोग करना, उनके सार्वजनिक जीवन की नींव है।",
+    "en": "Staying connected with the people of his village and region, understanding their problems and helping wherever possible is the foundation of his public life."
+  },
+  "intro.more": {
+    "hi": "पूरा परिचय पढ़ें",
+    "en": "Read the full profile"
+  },
+  "stat1.num": {
+    "hi": "2",
+    "en": "2"
+  },
+  "stat1.lbl": {
+    "hi": "विधानसभा क्षेत्र: बैहर और परसवाड़ा",
+    "en": "Assembly areas: Baihar and Paraswada"
+  },
+  "stat2.num": {
+    "hi": "2,800+",
+    "en": "2,800+"
+  },
+  "stat2.lbl": {
+    "hi": "सोशल मीडिया परिवार",
+    "en": "Social media family"
+  },
+  "stat3.num": {
+    "hi": "1",
+    "en": "1"
+  },
+  "stat3.lbl": {
+    "hi": "संकल्प: राष्ट्र सर्वोपरि",
+    "en": "Resolve: Nation First"
+  },
+  "stat4.num": {
+    "hi": "भाजपा",
+    "en": "BJP"
+  },
+  "stat4.lbl": {
+    "hi": "भारतीय जनता पार्टी",
+    "en": "Bharatiya Janata Party"
+  },
+  "focus.title": {
+    "hi": "काम के प्रमुख क्षेत्र",
+    "en": "Main areas of work"
+  },
+  "focus.sub": {
+    "hi": "सेवा, संगठन और युवाओं के लिए लगातार काम।",
+    "en": "Continuous work for service, organisation and youth."
+  },
+  "f1t": {
+    "hi": "समाजसेवा",
+    "en": "Social Service"
+  },
+  "f1d": {
+    "hi": "हर सुख-दुःख में जनता के साथ खड़े होना, सार्वजनिक समस्याओं से लेकर व्यक्तिगत सहयोग तक।",
+    "en": "Standing with the people in every joy and sorrow, from public issues to personal support."
+  },
+  "f2t": {
+    "hi": "संगठन",
+    "en": "Organisation"
+  },
+  "f2d": {
+    "hi": "बैहर और परसवाड़ा में भाजपा संगठन को बूथ स्तर तक मज़बूत करने वाला सक्रिय कार्यकर्ता।",
+    "en": "An active BJP karyakarta strengthening the party up to booth level in Baihar and Paraswada."
+  },
+  "f3t": {
+    "hi": "युवा और खेल",
+    "en": "Youth and Sports"
+  },
+  "f3d": {
+    "hi": "खेल आयोजनों, सांस्कृतिक कार्यक्रमों और सामाजिक गतिविधियों से युवाओं को आगे बढ़ाना।",
+    "en": "Taking youth forward through sports events, cultural programmes and community activities."
+  },
+  "focus.more": {
+    "hi": "सभी कार्य देखें",
+    "en": "View All Work"
+  },
+  "home.updatesTitle": {
+    "hi": "ताज़ा गतिविधि",
+    "en": "Latest Updates"
+  },
+  "home.updatesSub": {
+    "hi": "क्षेत्र में हाल की गतिविधियों की झलक।",
+    "en": "A glimpse of recent activities in the region."
+  },
+  "u1t": {
+    "hi": "युवा खेल आयोजन",
+    "en": "Youth sports events"
+  },
+  "u1d": {
+    "hi": "क्षेत्र में क्रिकेट और फुटबॉल प्रतियोगिताओं के ज़रिए युवाओं को प्रोत्साहन।",
+    "en": "Encouraging young people through cricket and football competitions in the region."
+  },
+  "u2t": {
+    "hi": "गाँवों में जनसंपर्क",
+    "en": "Public contact in villages"
+  },
+  "u2d": {
+    "hi": "ग्राम कार्यक्रमों और जनसभाओं में लोगों से सीधा संवाद।",
+    "en": "Direct dialogue with people at village programmes and public meetings."
+  },
+  "home.updatesMore": {
+    "hi": "सभी गतिविधियाँ देखें",
+    "en": "View All Updates"
+  },
+  "quote.text": {
+    "hi": "मेरा गाँव, मेरा तीर्थ। राष्ट्र सर्वोपरि, समर्पण ही संकल्प।",
+    "en": "My village, my tirtha. Nation first, dedication is the resolve."
+  },
+  "quote.cite": {
+    "hi": "रामेश्वर धरमलाल कटरे",
+    "en": "Rameshwar Dharamlal Katre"
+  },
+  "cta.title": {
+    "hi": "आइए, मिलकर क्षेत्र को और मज़बूत बनाएँ",
+    "en": "Together, let us build a stronger region"
+  },
+  "cta.text": {
+    "hi": "कोई जनसमस्या या सुझाव है? सीधे संपर्क करें।",
+    "en": "Have a public issue or a suggestion? Reach out directly."
+  },
+  "cta.btn": {
+    "hi": "संपर्क करें",
+    "en": "Contact"
+  },
+  "footer.tagline": {
+    "hi": "बैहर और परसवाड़ा, बालाघाट (म.प्र.) के एक समर्पित समाजसेवी, जो निष्ठा के साथ जनता की सेवा करते हैं।",
+    "en": "A dedicated social worker from Baihar and Paraswada, Balaghat (M.P.), serving the people with commitment."
+  },
+  "footer.pages": {
+    "hi": "पेज",
+    "en": "Pages"
+  },
+  "footer.disclaimerLink": {
+    "hi": "अस्वीकरण पढ़ें",
+    "en": "Read the disclaimer"
+  },
+  "footer.connect": {
+    "hi": "जुड़ें",
+    "en": "Connect"
+  },
+  "footer.disclaimer": {
+    "hi": "यह रामेश्वर धरमलाल कटरे की व्यक्तिगत वेबसाइट है। यह किसी सरकार, पार्टी या संगठन का आधिकारिक पोर्टल नहीं है।",
+    "en": "This is the personal website of Rameshwar Dharamlal Katre. It is not the official portal of any government, party or organisation."
+  },
+  "footer.name": {
+    "hi": "रामेश्वर धरमलाल कटरे",
+    "en": "Rameshwar Dharamlal Katre"
+  },
+  "footer.rights": {
+    "hi": "सर्वाधिकार सुरक्षित।",
+    "en": "All rights reserved."
+  },
+  "footer.made": {
+    "hi": "व्यक्तिगत पोर्टफोलियो",
+    "en": "Personal portfolio"
+  },
+  "about.title": {
+    "hi": "जनता को समर्पित एक जीवन",
+    "en": "A life dedicated to the people"
+  },
+  "about.lead": {
+    "hi": "रामेश्वर धरमलाल कटरे, बालाघाट जिले के बैहर और परसवाड़ा क्षेत्र के एक समाजसेवी और भारतीय जनता पार्टी से जुड़े राजनीतिक कार्यकर्ता हैं।",
+    "en": "Rameshwar Dharamlal Katre is a social worker and political karyakarta from the Baihar and Paraswada areas of Balaghat district, Madhya Pradesh."
+  },
+  "about.p1": {
+    "hi": "रामेश्वर धरमलाल कटरे मध्य प्रदेश के बालाघाट जिले के बैहर और परसवाड़ा क्षेत्र के एक समाजसेवी और राजनीतिक कार्यकर्ता हैं। वे भारतीय जनता पार्टी (भाजपा) से जुड़े हुए हैं और ज़मीनी स्तर पर जनता के बीच काम करते हैं।",
+    "en": "Rameshwar Dharamlal Katre is a social worker and political karyakarta from the Baihar and Paraswada areas of Balaghat district, Madhya Pradesh. He is associated with the Bharatiya Janata Party (BJP) and works among the people at the grassroots level."
+  },
+  "about.p2": {
+    "hi": "उनके सार्वजनिक जीवन की नींव एक सरल विचार पर टिकी है: अपने गाँव और क्षेत्र के लोगों से जुड़े रहना, उनकी समस्याओं को समझना और जहाँ तक संभव हो सहयोग करना। समाजसेवा से लेकर युवा और खेल गतिविधियों तक, वे समाज के रोज़मर्रा के जीवन में सक्रिय रूप से शामिल रहते हैं।",
+    "en": "His public life rests on a simple belief: to remain connected with the people of his village and region, to understand their problems, and to help wherever possible. From social work to youth and sports activities, he takes part in the everyday life of the community."
+  },
+  "about.p3": {
+    "hi": "'राष्ट्र सर्वोपरि' और 'वसुधैव कुटुम्बकम्' के मंत्र के साथ, वे क्षेत्र की सेवा और समर्पण की अपनी यात्रा जारी रखे हुए हैं।",
+    "en": "With the mantra of 'Nation First' and 'Vasudhaiva Kutumbakam', he continues his journey of service and dedication for the region."
+  },
+  "about.factsTitle": {
+    "hi": "एक नज़र में",
+    "en": "At a Glance"
+  },
+  "fact.name.l": {
+    "hi": "नाम",
+    "en": "Name"
+  },
+  "fact.name.v": {
+    "hi": "रामेश्वर धरमलाल कटरे",
+    "en": "Rameshwar Dharamlal Katre"
+  },
+  "fact.region.l": {
+    "hi": "क्षेत्र",
+    "en": "Region"
+  },
+  "fact.region.v": {
+    "hi": "बैहर और परसवाड़ा",
+    "en": "Baihar and Paraswada"
+  },
+  "fact.org.l": {
+    "hi": "संगठन",
+    "en": "Organisation"
+  },
+  "fact.org.v": {
+    "hi": "भारतीय जनता पार्टी (भाजपा)",
+    "en": "Bharatiya Janata Party (BJP)"
+  },
+  "fact.role.l": {
+    "hi": "भूमिका",
+    "en": "Role"
+  },
+  "fact.role.v": {
+    "hi": "समाजसेवी और कार्यकर्ता",
+    "en": "Social Worker and Karyakarta"
+  },
+  "fact.base.l": {
+    "hi": "आधार",
+    "en": "Base"
+  },
+  "fact.base.v": {
+    "hi": "बालाघाट, मध्य प्रदेश",
+    "en": "Balaghat, Madhya Pradesh"
+  },
+  "fact.lang.l": {
+    "hi": "भाषा",
+    "en": "Language"
+  },
+  "fact.lang.v": {
+    "hi": "हिंदी",
+    "en": "Hindi"
+  },
+  "about.valuesTitle": {
+    "hi": "मूल्य और दृष्टि",
+    "en": "Values and Vision"
+  },
+  "v1t": {
+    "hi": "राष्ट्र सर्वोपरि",
+    "en": "Nation First"
+  },
+  "v1d": {
+    "hi": "'राष्ट्र सर्वोपरि': राष्ट्र सबसे ऊपर, और समर्पण ही संकल्प।",
+    "en": "'Rashtra Sarvopari': the nation is supreme, and dedication is the resolve."
+  },
+  "v2t": {
+    "hi": "वसुधैव कुटुम्बकम्",
+    "en": "One World Family"
+  },
+  "v2d": {
+    "hi": "'वसुधैव कुटुम्बकम्': पूरा विश्व एक परिवार; सेवा की कोई सीमा नहीं।",
+    "en": "'Vasudhaiva Kutumbakam': the whole world is one family; service has no boundaries."
+  },
+  "v3t": {
+    "hi": "मेरा गाँव, मेरा तीर्थ",
+    "en": "My Village, My Tirtha"
+  },
+  "v3d": {
+    "hi": "'मेरा गाँव, मेरा तीर्थ': गाँव और उसके लोग पहला तीर्थ हैं।",
+    "en": "'Mera Gaon, Mera Tirth': the village and its people are the first place of worship."
+  },
+  "v4t": {
+    "hi": "समर्पण ही संकल्प",
+    "en": "Dedication is the Resolve"
+  },
+  "v4d": {
+    "hi": "'समर्पण ही संकल्प': जनता के लिए समर्पण ही हर प्रयास की नींव है।",
+    "en": "'Samarpan Hi Sankalp': devotion to the people is the foundation of every effort."
+  },
+  "about.journeyTitle": {
+    "hi": "सार्वजनिक जीवन की यात्रा",
+    "en": "The Journey"
+  },
+  "about.journeySub": {
+    "hi": "सेवा पर आधारित सार्वजनिक जीवन के चरण।",
+    "en": "Phases of a public life built on service."
+  },
+  "j1t": {
+    "hi": "समाजसेवा की शुरुआत",
+    "en": "Beginning of Social Service"
+  },
+  "j1d": {
+    "hi": "अपने गाँव और क्षेत्र से शुरुआत करते हुए, लोगों की ज़रूरतों और समस्याओं में उनके साथ खड़े होना।",
+    "en": "Starting from his own village and area, standing with the people in their needs and problems."
+  },
+  "j2t": {
+    "hi": "पार्टी संगठन से जुड़ाव",
+    "en": "Joining the Party Organisation"
+  },
+  "j2d": {
+    "hi": "बैहर और परसवाड़ा में भाजपा की गतिविधियों और अभियानों में सक्रिय सहभागिता।",
+    "en": "Active participation in BJP activities and campaigns in Baihar and Paraswada."
+  },
+  "j3t": {
+    "hi": "युवा और खेल",
+    "en": "Youth and Sports"
+  },
+  "j3d": {
+    "hi": "खेल आयोजनों और युवा कार्यक्रमों को बढ़ावा देकर नई पीढ़ी की ऊर्जा को सही दिशा देना।",
+    "en": "Promoting sports events and youth programmes to channel the energy of the new generation."
+  },
+  "j4t": {
+    "hi": "जनसंपर्क और समाधान",
+    "en": "Public Contact and Solutions"
+  },
+  "j4d": {
+    "hi": "जनता से सीधा जुड़ाव रखना और स्थानीय मुद्दों को सही मंच तक पहुँचाना।",
+    "en": "Staying directly connected with the public and taking local issues to the right platform."
+  },
+  "j5t": {
+    "hi": "आज का संकल्प",
+    "en": "Today's Resolve"
+  },
+  "j5d": {
+    "hi": "'राष्ट्र सर्वोपरि' के मंत्र और समर्पण के भाव के साथ सेवा के मार्ग पर निरंतर आगे बढ़ना।",
+    "en": "Continuing on the path of service with the mantra 'Nation First' and a spirit of dedication."
+  },
+  "quote2.text": {
+    "hi": "वसुधैव कुटुम्बकम्: सेवा ही सच्चा धर्म है।",
+    "en": "Vasudhaiva Kutumbakam: service is the true dharma."
+  },
+  "quote2.cite": {
+    "hi": "रामेश्वर धरमलाल कटरे",
+    "en": "Rameshwar Dharamlal Katre"
+  },
+  "work.title": {
+    "hi": "सेवा और संकल्प",
+    "en": "Service and Resolve"
+  },
+  "work.lead": {
+    "hi": "जिन क्षेत्रों में काम होता है और जिन मुद्दों पर संकल्प है।",
+    "en": "The areas where he works and the issues he is committed to."
+  },
+  "issues.title": {
+    "hi": "मुख्य मुद्दे",
+    "en": "Key Issues"
+  },
+  "issues.sub": {
+    "hi": "स्थिति और संकल्प: जिन मुद्दों पर ध्यान देना ज़रूरी है।",
+    "en": "The situation and the resolve: what needs attention."
+  },
+  "is1t": {
+    "hi": "शिक्षा",
+    "en": "Education"
+  },
+  "issue.problem": {
+    "hi": "स्थिति",
+    "en": "Situation"
+  },
+  "is1p": {
+    "hi": "सरकारी स्कूलों की गुणवत्ता और बच्चों की पढ़ाई पर ध्यान सबसे ज़रूरी है।",
+    "en": "The quality of government schools and children's learning needs urgent attention."
+  },
+  "issue.resolve": {
+    "hi": "संकल्प",
+    "en": "Resolve"
+  },
+  "is1s": {
+    "hi": "हर बच्चे को अच्छी शिक्षा मिले और युवाओं को आगे बढ़ने का सही मार्ग मिले।",
+    "en": "Every child should get a good education, and youth should get the right path to move ahead."
+  },
+  "is2t": {
+    "hi": "स्वास्थ्य",
+    "en": "Health"
+  },
+  "is2p": {
+    "hi": "गाँव-गाँव में इलाज और स्वास्थ्य सुविधाओं की पहुँच अभी कम है।",
+    "en": "Access to treatment and health facilities in villages is still limited."
+  },
+  "is2s": {
+    "hi": "स्वास्थ्य शिविर, जागरूकता और अस्पतालों तक सुविधा के लिए लगातार आवाज़ उठाना।",
+    "en": "Raising a consistent voice for health camps, awareness and better access to hospitals."
+  },
+  "is3t": {
+    "hi": "युवा और खेल",
+    "en": "Youth and Sports"
+  },
+  "is3p": {
+    "hi": "युवाओं के पास खेल और रोज़गार के कम अवसर हैं।",
+    "en": "Young people have few opportunities in sports and employment."
+  },
+  "is3s": {
+    "hi": "खेल प्रतियोगिताएँ, युवा मिलन और कौशल के अवसर बढ़ाना।",
+    "en": "Increasing sports competitions, youth meets and skill opportunities."
+  },
+  "is4t": {
+    "hi": "ग्राम विकास",
+    "en": "Rural Development"
+  },
+  "is4p": {
+    "hi": "गाँवों में सड़क, पानी और बुनियादी सुविधाओं की कमी है।",
+    "en": "Villages still lack roads, water and basic facilities."
+  },
+  "is4s": {
+    "hi": "ग्रामीण मुद्दों को सही मंच तक पहुँचाना और समाधान तक साथ देना।",
+    "en": "Taking rural issues to the right platform and supporting them until a solution."
+  },
+  "is5t": {
+    "hi": "महिला सशक्तिकरण",
+    "en": "Women's Empowerment"
+  },
+  "is5p": {
+    "hi": "महिलाओं को सुरक्षा, शिक्षा और आत्मनिर्भरता में और सहयोग चाहिए।",
+    "en": "Women need more support for safety, education and self-reliance."
+  },
+  "is5s": {
+    "hi": "महिला समूहों, स्वरोजगार और सुरक्षा के लिए सामूहिक प्रयास।",
+    "en": "Collective efforts for women's groups, self-employment and safety."
+  },
+  "work.areasTitle": {
+    "hi": "सेवा के क्षेत्र",
+    "en": "Areas of Service"
+  },
+  "a1t": {
+    "hi": "समाजसेवा और जनसहयोग",
+    "en": "Social Service and Public Help"
+  },
+  "a1d": {
+    "hi": "हर सुख-दुःख में जनता के साथ खड़े होना और सार्वजनिक समस्याओं के समाधान तक पहुँचने में सहयोग करना।",
+    "en": "Standing with the people in every joy and sorrow, and helping them reach solutions to public issues."
+  },
+  "a2t": {
+    "hi": "भाजपा संगठन",
+    "en": "BJP Organisation"
+  },
+  "a2d": {
+    "hi": "बूथ और मंडल स्तर पर पार्टी को मज़बूत करना और हर अभियान में निष्ठा से भाग लेना।",
+    "en": "Strengthening the party at the booth and mandal level and participating in every campaign with dedication."
+  },
+  "a3t": {
+    "hi": "युवा, खेल और संस्कृति",
+    "en": "Youth, Sports and Culture"
+  },
+  "a3d": {
+    "hi": "खेल आयोजनों, सांस्कृतिक कार्यक्रमों और युवा मिलनों को प्रोत्साहन, जिससे समाज एकजुट हो।",
+    "en": "Supporting sports events, cultural programmes and youth gatherings that bring the community together."
+  },
+  "a4t": {
+    "hi": "ग्रामीण विकास",
+    "en": "Rural Development"
+  },
+  "a4d": {
+    "hi": "गाँव स्तर के मुद्दों को उठाना और बैहर-परसवाड़ा के ग्रामीण क्षेत्रों में बुनियादी सुविधाओं के लिए काम करना।",
+    "en": "Raising village-level issues and working for basic facilities in the rural areas of Baihar and Paraswada."
+  },
+  "a5t": {
+    "hi": "किसान और मज़दूर",
+    "en": "Farmers and Labourers"
+  },
+  "a5d": {
+    "hi": "क्षेत्र के किसान और मज़दूर परिवारों के साथ खड़े होना और उनकी बात सही स्तर तक पहुँचाना।",
+    "en": "Standing with the farming and labour families of the region and raising their concerns at the right level."
+  },
+  "a6t": {
+    "hi": "जनसंवाद",
+    "en": "Public Dialogue"
+  },
+  "a6d": {
+    "hi": "बैठकों, दौरों और सोशल मीडिया के ज़रिए जनता से निरंतर संपर्क और हर अपडेट की जानकारी।",
+    "en": "Constant contact with the public through meetings, visits and social media, and sharing every update."
+  },
+  "work.approachTitle": {
+    "hi": "काम करने का तरीका",
+    "en": "Working Style"
+  },
+  "ap1t": {
+    "hi": "सीधा संवाद",
+    "en": "Direct Dialogue"
+  },
+  "ap1d": {
+    "hi": "लोगों से मिलना और उनकी समस्याएँ सीधे सुनना।",
+    "en": "Meeting people and listening to their problems directly."
+  },
+  "ap2t": {
+    "hi": "स्थानीय समाधान",
+    "en": "Local Solutions"
+  },
+  "ap2d": {
+    "hi": "स्थानीय समस्याओं का व्यावहारिक समाधान स्थानीय स्तर पर खोजना।",
+    "en": "Finding practical solutions to local problems at the local level."
+  },
+  "ap3t": {
+    "hi": "सेवा ही संस्कार",
+    "en": "Service as Sanskar"
+  },
+  "ap3d": {
+    "hi": "सेवा कोई उपकार नहीं, बल्कि कर्तव्य और संस्कार है।",
+    "en": "Service is not a favour, but a culture and a duty."
+  },
+  "work.note": {
+    "hi": "नोट: यह पोर्टफोलियो एक सामान्य परिचय देता है। विस्तृत उपलब्धियाँ और पद शीघ्र जोड़े जाएँगे।",
+    "en": "Note: This portfolio gives a general introduction. Detailed achievements and positions will be added soon."
+  },
+  "updates.title": {
+    "hi": "गतिविधि और अपडेट",
+    "en": "Activities and Updates"
+  },
+  "updates.lead": {
+    "hi": "क्षेत्र में रोज़मर्रा के काम और आयोजनों की झलक।",
+    "en": "A glimpse of everyday work and events in the region."
+  },
+  "updates.listTitle": {
+    "hi": "हाल की गतिविधियाँ",
+    "en": "Recent Activities"
+  },
+  "u1tag": {
+    "hi": "युवा और खेल",
+    "en": "Youth and Sports"
+  },
+  "post.ig": {
+    "hi": "Instagram पर देखें",
+    "en": "View on Instagram"
+  },
+  "u2tag": {
+    "hi": "जनसंपर्क",
+    "en": "Public Contact"
+  },
+  "u3tag": {
+    "hi": "समाजसेवा",
+    "en": "Social Service"
+  },
+  "u3t": {
+    "hi": "सामाजिक कार्यक्रम",
+    "en": "Community programmes"
+  },
+  "u3d": {
+    "hi": "सामाजिक कार्यक्रमों और सामूहिक आयोजनों में सहभागिता।",
+    "en": "Taking part in social programmes and community events."
+  },
+  "u4tag": {
+    "hi": "भाजपा",
+    "en": "BJP"
+  },
+  "u4t": {
+    "hi": "पार्टी कार्यक्रम",
+    "en": "Party programmes"
+  },
+  "u4d": {
+    "hi": "भाजपा के कार्यक्रमों और अभियानों में सक्रिय भूमिका।",
+    "en": "An active role in BJP programmes and campaigns."
+  },
+  "updates.note": {
+    "hi": "तारीख और फोटो हर पोस्ट में जल्द जोड़े जाएँगे।",
+    "en": "Dates and photos will be added to each post soon."
+  },
+  "updates.upcomingTitle": {
+    "hi": "आगामी कार्यक्रम",
+    "en": "Upcoming Events"
+  },
+  "updates.upcomingText": {
+    "hi": "अभी कोई आगामी कार्यक्रम सूचीबद्ध नहीं है। जुड़ते ही जानकारी यहाँ दी जाएगी।",
+    "en": "No upcoming events are listed yet. Information will be added here as soon as it is confirmed."
+  },
+  "updates.followTitle": {
+    "hi": "रोज़ के अपडेट के लिए Instagram",
+    "en": "Daily updates on Instagram"
+  },
+  "updates.followText": {
+    "hi": "नवीनतम रील्स, फोटो और गतिविधियाँ Instagram प्रोफ़ाइल पर देखें।",
+    "en": "See the latest reels, photos and activities on the Instagram profile."
+  },
+  "updates.followBtn": {
+    "hi": "Instagram खोलें",
+    "en": "Open Instagram"
+  },
+  "media.title": {
+    "hi": "मीडिया और सोशल",
+    "en": "Media and Social"
+  },
+  "media.lead": {
+    "hi": "सोशल मीडिया पर रोज़मर्रा के कार्यों और आयोजनों को देखें।",
+    "en": "See everyday work and events on social media."
+  },
+  "media.socialTitle": {
+    "hi": "सोशल मीडिया",
+    "en": "Social Media"
+  },
+  "media.followers": {
+    "hi": "फ़ॉलोअर्स",
+    "en": "followers"
+  },
+  "media.igDesc": {
+    "hi": "क्षेत्र से रोज़ाना रील्स, फोटो और अपडेट।",
+    "en": "Daily reels, photos and updates from the region."
+  },
+  "media.igBtn": {
+    "hi": "Instagram खोलें",
+    "en": "Open Instagram"
+  },
+  "media.fbDesc": {
+    "hi": "फेसबुक पर समुदाय से जुड़ें।",
+    "en": "Connect with the community on Facebook."
+  },
+  "media.fbBtn": {
+    "hi": "Facebook खोलें",
+    "en": "Open Facebook"
+  },
+  "media.pressTitle": {
+    "hi": "प्रेस और खबरें",
+    "en": "Press and News"
+  },
+  "media.pressText": {
+    "hi": "अभी कोई प्रेस लिंक या खबर सूचीबद्ध नहीं है। प्रेस संबंधी पूछताछ के लिए संपर्क करें।",
+    "en": "No press links or news items are listed yet. For press enquiries, please get in touch."
+  },
+  "media.galleryTitle": {
+    "hi": "कार्य गैलरी",
+    "en": "Work Gallery"
+  },
+  "media.gallerySub": {
+    "hi": "फोटो शीघ्र जोड़ी जाएँगी। श्रेणियाँ तैयार हैं:",
+    "en": "Photos will be added soon. These categories are ready:"
+  },
+  "media.g1": {
+    "hi": "समाजसेवा",
+    "en": "Social Service"
+  },
+  "media.g2": {
+    "hi": "युवा और खेल",
+    "en": "Youth and Sports"
+  },
+  "media.g3": {
+    "hi": "ग्राम भ्रमण",
+    "en": "Village Visits"
+  },
+  "media.g4": {
+    "hi": "पार्टी कार्यक्रम",
+    "en": "Party Programmes"
+  },
+  "contact.title": {
+    "hi": "आइए, बात करें",
+    "en": "Let's talk"
+  },
+  "contact.lead": {
+    "hi": "किसी भी जनसमस्या, सुझाव या निमंत्रण के लिए नीचे दिए विवरण का उपयोग करें।",
+    "en": "Use the details below for any public issue, suggestion or invitation."
+  },
+  "contact.detailsTitle": {
+    "hi": "संपर्क विवरण",
+    "en": "Contact Details"
+  },
+  "c.phone.l": {
+    "hi": "फ़ोन / व्हाट्सऐप",
+    "en": "Phone / WhatsApp"
+  },
+  "c.phone.v": {
+    "hi": "शीघ्र उपलब्ध",
+    "en": "Coming soon"
+  },
+  "c.email.l": {
+    "hi": "ईमेल",
+    "en": "Email"
+  },
+  "c.email.v": {
+    "hi": "शीघ्र उपलब्ध",
+    "en": "Coming soon"
+  },
+  "c.area.l": {
+    "hi": "कार्यक्षेत्र",
+    "en": "Area of Work"
+  },
+  "c.area.v": {
+    "hi": "बैहर और परसवाड़ा, जिला बालाघाट, मध्य प्रदेश",
+    "en": "Baihar and Paraswada, District Balaghat, Madhya Pradesh"
+  },
+  "c.social.l": {
+    "hi": "सोशल मीडिया",
+    "en": "Social Media"
+  },
+  "contact.whyTitle": {
+    "hi": "किस लिए संपर्क करें",
+    "en": "What to Contact For"
+  },
+  "contact.why1": {
+    "hi": "जनसमस्या या सुझाव बताने के लिए",
+    "en": "To share a public issue or suggestion"
+  },
+  "contact.why2": {
+    "hi": "कार्यक्रम या आयोजन का निमंत्रण",
+    "en": "Invitation for a programme or event"
+  },
+  "contact.why3": {
+    "hi": "मीडिया संबंधी बातचीत",
+    "en": "Media enquiries"
+  },
+  "contact.why4": {
+    "hi": "स्वयंसेवा या सहयोग के लिए",
+    "en": "For volunteering or support"
+  },
+  "contact.note": {
+    "hi": "नवीनतम अपडेट के लिए सोशल मीडिया प्रोफ़ाइल देखें।",
+    "en": "For the latest updates, follow the social media profiles."
+  },
+  "disc.title": {
+    "hi": "अस्वीकरण और प्राइवेसी",
+    "en": "Disclaimer and Privacy"
+  },
+  "disc.lead": {
+    "hi": "इस वेबसाइट के बारे में ज़रूरी जानकारी।",
+    "en": "Important information about this website."
+  },
+  "disc.s1t": {
+    "hi": "वेबसाइट का स्वरूप",
+    "en": "About this website"
+  },
+  "disc.s1p": {
+    "hi": "यह रामेश्वर धरमलाल कटरे की व्यक्तिगत वेबसाइट है। यह किसी सरकार, राजनीतिक दल या संगठन का आधिकारिक पोर्टल नहीं है। यहाँ दी गई जानकारी केवल परिचय के लिए है।",
+    "en": "This is the personal website of Rameshwar Dharamlal Katre. It is not the official portal of any government, political party or organisation. The information here is only for introduction."
+  },
+  "disc.s2t": {
+    "hi": "जानकारी की सत्यता",
+    "en": "Accuracy of information"
+  },
+  "disc.s2p": {
+    "hi": "इस वेबसाइट पर दी गई जानकारी सार्वजनिक स्रोतों और उपलब्ध विवरणों पर आधारित है। किसी तथ्य में सुधार या बदलाव के लिए संपर्क करें।",
+    "en": "The information on this website is based on public sources and available details. Please get in touch for any correction or change in a fact."
+  },
+  "disc.s3t": {
+    "hi": "फोटो और सामग्री",
+    "en": "Photos and material"
+  },
+  "disc.s3p": {
+    "hi": "वेबसाइट पर उपयोग होने वाली फोटो और सामग्री की अनुमति संबंधित व्यक्ति से ली जाएगी। बिना अनुमति किसी की फोटो नहीं लगाई जाएगी।",
+    "en": "Permission for photos and material used on the website will be taken from the concerned person. No one's photo will be used without permission."
+  },
+  "disc.s4t": {
+    "hi": "चुनाव संबंधी नोट",
+    "en": "Note on elections"
+  },
+  "disc.s4p": {
+    "hi": "चुनाव के समय भारत निर्वाचन आयोग के नियम और दिशानिर्देश लागू होते हैं। उस समय वेबसाइट की सामग्री की समीक्षा की जाएगी।",
+    "en": "During elections, the rules and guidelines of the Election Commission of India apply. The content of the website will be reviewed at that time."
+  },
+  "disc.s5t": {
+    "hi": "प्राइवेसी",
+    "en": "Privacy"
+  },
+  "disc.s5p": {
+    "hi": "यह वेबसाइट आपकी कोई व्यक्तिगत जानकारी अपने आप एकत्र नहीं करती। संपर्क के लिए भेजी गई जानकारी केवल जवाब देने के लिए उपयोग होगी।",
+    "en": "This website does not automatically collect any personal information from you. Information sent for contact will be used only to reply."
+  },
+  "disc.s6t": {
+    "hi": "सुधार और संपर्क",
+    "en": "Corrections and contact"
+  },
+  "disc.s6p": {
+    "hi": "किसी गलत या पुरानी जानकारी के बारे में बताने के लिए संपर्क पेज के ज़रिए हमें लिखें।",
+    "en": "To report any wrong or old information, write to us through the contact page."
+  },
+  "c.social.v": {
+    "hi": "",
+    "en": "Connect on Instagram and Facebook"
+  }
+}
