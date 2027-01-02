@@ -2,6 +2,7 @@
   "name": "rameshwar-katre-portfolio",
   "version": "2.0.0",
   "private": true,
+  "type": "module",
   "description": "Bilingual portfolio website of Rameshwar Dharamlal Katre (MERN stack)",
   "scripts": {
     "install:all": "npm install && npm --prefix server install && npm --prefix client install",
